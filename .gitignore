@@ -2,6 +2,7 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+DS_Store
 .venv/
 env/
 dist/
@@ -9,3 +10,8 @@ build/
 temp_git/
 frontend/node_modules/
 backend/__pycache__/
+
+# Exclude zip, pdf and readme files
+*.zip
+*.pdf
+README.md
